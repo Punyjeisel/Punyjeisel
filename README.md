@@ -52,10 +52,12 @@ Diseño, desarrollo, pruebo y despliego aplicaciones web. Me gusta resolver lo q
 
 ## Otros proyectos
 
-| Proyecto | Qué trabajé | Estado |
-| --- | --- | --- |
-| **RealEstateApp** | Endpoints REST de catálogos inmobiliarios en .NET, EF Core y SQL Server, dentro de una arquitectura Onion. | Proyecto académico en equipo |
-| **Artemis Banking Pro** | Sistema académico centrado en cuentas bancarias y flujos de transferencias. | En desarrollo |
+| Repositorio público | Qué puedes revisar |
+| --- | --- |
+| [**Electium**](https://github.com/Punyjeisel/Electium) | Código y documentación de un sistema de votación en C#. |
+| [**APIs-Pedidos**](https://github.com/Punyjeisel/APIs-Pedidos) | Código de una práctica en C# sobre APIs de pedidos. |
+
+**Proyectos académicos sin enlace público:** RealEstateApp (endpoints de catálogos inmobiliarios en un proyecto en equipo) y Artemis Banking Pro (cuentas y transferencias, en desarrollo).
 
 ## Con qué trabajo
 
