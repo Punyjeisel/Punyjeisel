@@ -3,7 +3,19 @@
 # Jeisel Barley
 
 **Desarrollador Full Stack con enfoque en backend**  
-C# · ASP.NET Core · SQL · React · TypeScript
+C# · ASP.NET Core · PostgreSQL · React · TypeScript
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" alt="C#" title="C#" width="34" height="34">
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" alt=".NET" title=".NET" width="34" height="34">
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="34" height="34">
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" title="React" width="34" height="34">
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="34" height="34">
+</p>
 
 [Ver el proyecto principal](#appointmentapp) · [LinkedIn](https://www.linkedin.com/in/jeisel-barley-a892612b5)
 
@@ -19,9 +31,16 @@ Diseño, desarrollo, pruebo y despliego aplicaciones web. Me gusta resolver lo q
 
 [**Probar la demo**](https://punnyserver.tailb33e70.ts.net/) · [**Ver el código y la documentación**](https://github.com/Punyjeisel/AppointmentApp)
 
-<a href="https://github.com/Punyjeisel/AppointmentApp">
-  <img src="https://raw.githubusercontent.com/Punyjeisel/AppointmentApp/main/docs/portafolio/01-horarios.png" alt="AppointmentApp: selección de fecha y horarios disponibles" width="720">
-</a>
+<table>
+  <tr>
+    <th width="50%">Horarios disponibles</th>
+    <th width="50%">Reprogramación de una cita</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Punyjeisel/AppointmentApp/blob/main/docs/portafolio/01-horarios.png"><img src="https://raw.githubusercontent.com/Punyjeisel/AppointmentApp/main/docs/portafolio/01-horarios.png" alt="AppointmentApp: selección de fecha y horarios disponibles" width="355"></a></td>
+    <td><a href="https://github.com/Punyjeisel/AppointmentApp/blob/main/docs/portafolio/02-reprogramacion.png"><img src="https://raw.githubusercontent.com/Punyjeisel/AppointmentApp/main/docs/portafolio/02-reprogramacion.png" alt="AppointmentApp: selección de un horario al reprogramar" width="355"></a></td>
+  </tr>
+</table>
 
 - **Reservas sin duplicados:** el servidor valida la disponibilidad al guardar y protege el turno ante solicitudes simultáneas.
 - **Reprogramación y notificaciones:** el cambio conserva la cita original; si falla el correo, la cita no se pierde.
