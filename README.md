@@ -17,7 +17,7 @@ C# · ASP.NET Core · PostgreSQL · React · TypeScript
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="34" height="34">
 </p>
 
-[Ver el proyecto principal](#appointmentapp) · [LinkedIn](https://www.linkedin.com/in/jeisel-barley-a892612b5)
+[AppointmentApp](#appointmentapp) · [Artemis Banking Pro](#artemis-banking-pro) · [LinkedIn](https://www.linkedin.com/in/jeisel-barley-a892612b5)
 
 </div>
 
@@ -52,6 +52,16 @@ Diseño, desarrollo, pruebo y despliego aplicaciones web. Me gusta resolver lo q
 
 *Si pruebas la demo, no introduzcas correos de otras personas.*
 
+## Artemis Banking Pro
+
+**Sistema bancario académico en .NET 10, desarrollado como proyecto final del ITLA.** Construí una aplicación web MVC y una API REST que comparten las mismas reglas de negocio para gestionar cuentas, transferencias y beneficiarios.
+
+- **Consistencia de los saldos.** El servidor valida los fondos y registra los movimientos dentro de una transacción con EF Core y SQL Server. Si falla un paso, se revierten los cambios.
+- **Acceso según el rol.** Separé los permisos de cliente, administrador, cajero y comercio con ASP.NET Core Identity. La web usa cookies y la API usa JWT.
+- **Pruebas y despliegue.** Escribí pruebas unitarias con xUnit, pruebas de integración con SQL Server y recorridos automatizados con Playwright. Separé el despliegue en Azure de la web, la API y una Function para la actualización programada de cuotas vencidas.
+
+**Stack:** C# · .NET 10 · arquitectura Onion · ASP.NET Core MVC y Web API · EF Core · SQL Server · xUnit · Playwright · Azure.
+
 ## Otros proyectos
 
 | Repositorio público | Qué puedes revisar |
@@ -59,7 +69,7 @@ Diseño, desarrollo, pruebo y despliego aplicaciones web. Me gusta resolver lo q
 | [**Hostify**](https://github.com/Punyjeisel/Hostify) | Aplicación de gestión de hospedaje con C#, .NET y SQL Server. |
 | [**Electium**](https://github.com/Punyjeisel/Electium) | Código y documentación de un sistema de votación en C#. |
 
-**Proyectos académicos sin enlace público:** RealEstateApp (endpoints de catálogos inmobiliarios en un proyecto en equipo) y Artemis Banking Pro (cuentas y transferencias, en desarrollo).
+**Otro proyecto académico:** RealEstateApp (endpoints de catálogos inmobiliarios en un proyecto en equipo).
 
 ## Con qué trabajo
 
