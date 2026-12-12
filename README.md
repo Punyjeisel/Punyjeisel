@@ -27,9 +27,9 @@ Diseño, desarrollo, pruebo y despliego aplicaciones web. Me gusta resolver lo q
 
 ## AppointmentApp
 
-**Sistema web de gestión de citas para celular y computadora.** Desarrollé la interfaz, la API y la base de datos, y desplegué la versión base en Linux.
+**Reservas en línea para negocios que necesitan una agenda flexible.** Diseñé y desarrollé la aplicación completa, desde la interfaz para celular y computadora hasta la API y PostgreSQL. El negocio puede configurar sus servicios y horarios sin tocar código.
 
-[**Probar la demo**](https://punnyserver.tailb33e70.ts.net/) · [**Ver el código y la documentación**](https://github.com/Punyjeisel/AppointmentApp)
+[**Ver el panel en 34 segundos**](https://github.com/Punyjeisel/AppointmentApp/blob/main/docs/portafolio/03-flujo-administrador-completo.mp4) · [Probar la demo](https://punnyserver.tailb33e70.ts.net/) · [Ver el código](https://github.com/Punyjeisel/AppointmentApp)
 
 <table>
   <tr>
@@ -42,13 +42,15 @@ Diseño, desarrollo, pruebo y despliego aplicaciones web. Me gusta resolver lo q
   </tr>
 </table>
 
-- **Reservas sin duplicados:** el servidor valida la disponibilidad al guardar y protege el turno ante solicitudes simultáneas.
-- **Reprogramación y notificaciones:** el cambio conserva la cita original; si falla el correo, la cita no se pierde.
-- **Calidad:** 27 pruebas unitarias en la versión base. El repositorio incluye instrucciones para ejecutar la app en local.
+- **Agenda que se adapta al negocio:** servicios con duración propia, capacidad de atención, turnos, horarios semanales y bloqueos.
+- **Disponibilidad validada en la API:** el servidor combina la configuración de la agenda con las citas existentes y vuelve a comprobar el turno al reservar.
+- **Dos formas de reservar:** el visitante consulta sus citas con un código temporal; el cliente registrado usa los datos verificados de su cuenta.
 
-**Stack:** ASP.NET Core Web API · React · TypeScript · PostgreSQL · EF Core · xUnit
+**Otros recorridos:** [Visitante sin cuenta · 21 s](https://github.com/Punyjeisel/AppointmentApp/blob/main/docs/portafolio/01-flujo-visitante-sin-cuenta.mp4) · [Cliente registrado · 22 s](https://github.com/Punyjeisel/AppointmentApp/blob/main/docs/portafolio/02-flujo-usuario-registrado.mp4)
 
-*Para probar la demo, usa datos ficticios y no introduzcas correos de otras personas.*
+**Stack:** C# · ASP.NET Core Web API · React · TypeScript · PostgreSQL · EF Core.
+
+*Si pruebas la demo, no introduzcas correos de otras personas.*
 
 ## Otros proyectos
 
