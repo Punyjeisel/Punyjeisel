@@ -29,7 +29,11 @@ Diseño, desarrollo, pruebo y despliego aplicaciones web. Me gusta resolver lo q
 
 **Reservas en línea para negocios que necesitan una agenda flexible.** Diseñé y desarrollé la aplicación completa, desde la interfaz para celular y computadora hasta la API y PostgreSQL. El negocio puede configurar sus servicios y horarios sin tocar código.
 
-[**Ver el panel en 34 segundos**](https://github.com/Punyjeisel/AppointmentApp/blob/main/docs/portafolio/03-flujo-administrador-completo.mp4) · [Probar la demo](https://punnyserver.tailb33e70.ts.net/) · [Ver el código](https://github.com/Punyjeisel/AppointmentApp)
+[**Ver los tres recorridos**](https://github.com/Punyjeisel/AppointmentApp#videos-de-demostración) · [Probar la demo](https://punnyserver.tailb33e70.ts.net/) · [Ver el código](https://github.com/Punyjeisel/AppointmentApp)
+
+**Demo del panel administrativo:** servicios, capacidad y horarios en 34 segundos.
+
+https://github.com/user-attachments/assets/839d7559-1aa5-414d-b426-a516a115fee4
 
 <table>
   <tr>
