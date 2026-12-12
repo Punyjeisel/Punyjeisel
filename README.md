@@ -56,6 +56,12 @@ Diseño, desarrollo, pruebo y despliego aplicaciones web. Me gusta resolver lo q
 
 **Sistema bancario académico en .NET 10, desarrollado como proyecto final del ITLA.** Construí una aplicación web MVC y una API REST que comparten las mismas reglas de negocio para gestionar cuentas, transferencias y beneficiarios.
 
+**[Abrir demo en Azure](https://artemisbankingpro-ftdnd9g4hxe5ame2.brazilsouth-01.azurewebsites.net) · [Ver el código](https://github.com/Punyjeisel/Artemis) · [Ver los cuatro roles](https://github.com/Punyjeisel/Artemis#videos-de-demostración)**
+
+**Demo del cliente:** transferencias y saldos actualizados, en 47 segundos. La aplicación en Azure abre en el inicio de sesión.
+
+https://github.com/user-attachments/assets/7573375d-dc85-46a1-a7d7-3917af8906a4
+
 - **Consistencia de los saldos.** El servidor valida los fondos y registra los movimientos dentro de una transacción con EF Core y SQL Server. Si falla un paso, se revierten los cambios.
 - **Acceso según el rol.** Separé los permisos de cliente, administrador, cajero y comercio con ASP.NET Core Identity. La web usa cookies y la API usa JWT.
 - **Pruebas y despliegue.** Escribí pruebas unitarias con xUnit, pruebas de integración con SQL Server y recorridos automatizados con Playwright. Separé el despliegue en Azure de la web, la API y una Function para la actualización programada de cuotas vencidas.
