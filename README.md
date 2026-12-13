@@ -31,6 +31,10 @@ Diseño, desarrollo, pruebo y despliego aplicaciones web. Me gusta resolver lo q
 
 [**Ver las demos**](https://github.com/Punyjeisel/AppointmentApp#videos-de-demostración) · [Probar la demo](https://punnyserver.tailb33e70.ts.net/) · [Ver el código](https://github.com/Punyjeisel/AppointmentApp)
 
+**Nuevo: chat web y WhatsApp en pruebas (62 s).** El chat responde preguntas de horarios y ubicación. En WhatsApp, la consulta de citas privadas exige una cuenta vinculada. El video usa un número de prueba de Meta y una simulación local.
+
+https://github.com/user-attachments/assets/fca2d959-ace1-43ba-a164-f77a0d7cfc4d
+
 **Demo del panel administrativo:** servicios, capacidad y horarios en 34 segundos.
 
 https://github.com/user-attachments/assets/839d7559-1aa5-414d-b426-a516a115fee4
