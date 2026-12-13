@@ -29,7 +29,7 @@ Diseño, desarrollo, pruebo y despliego aplicaciones web. Me gusta resolver lo q
 
 **Reservas en línea para negocios que necesitan una agenda flexible.** Diseñé y desarrollé la aplicación completa, desde la interfaz para celular y computadora hasta la API y PostgreSQL. El negocio puede configurar sus servicios y horarios sin tocar código.
 
-[**Ver los tres recorridos**](https://github.com/Punyjeisel/AppointmentApp#videos-de-demostración) · [Probar la demo](https://punnyserver.tailb33e70.ts.net/) · [Ver el código](https://github.com/Punyjeisel/AppointmentApp)
+[**Ver las demos**](https://github.com/Punyjeisel/AppointmentApp#videos-de-demostración) · [Probar la demo](https://punnyserver.tailb33e70.ts.net/) · [Ver el código](https://github.com/Punyjeisel/AppointmentApp)
 
 **Demo del panel administrativo:** servicios, capacidad y horarios en 34 segundos.
 
@@ -49,6 +49,7 @@ https://github.com/user-attachments/assets/839d7559-1aa5-414d-b426-a516a115fee4
 - **Agenda que se adapta al negocio:** servicios con duración propia, capacidad de atención, turnos, horarios semanales y bloqueos.
 - **Disponibilidad validada en la API:** el servidor combina la configuración de la agenda con las citas existentes y vuelve a comprobar el turno al reservar.
 - **Dos formas de reservar:** el visitante consulta sus citas con un código temporal; el cliente registrado usa los datos verificados de su cuenta.
+- **Chat de ayuda automatizado:** responde con los horarios y la ubicación configurados por el negocio y muestra un enlace a Google Maps. El adaptador opcional de WhatsApp ofrece información pública y limita la consulta de citas a números vinculados a una cuenta activa; el recorrido de WhatsApp se validó en un entorno de pruebas.
 
 **Otros recorridos:** [Visitante sin cuenta · 21 s](https://github.com/Punyjeisel/AppointmentApp/blob/main/docs/portafolio/01-flujo-visitante-sin-cuenta.mp4) · [Cliente registrado · 22 s](https://github.com/Punyjeisel/AppointmentApp/blob/main/docs/portafolio/02-flujo-usuario-registrado.mp4)
 
