@@ -29,7 +29,7 @@ Diseño, desarrollo, pruebo y despliego aplicaciones web. Me gusta resolver lo q
 
 **Reservas en línea para negocios que necesitan una agenda flexible.** Diseñé y desarrollé la aplicación completa, desde la interfaz para celular y computadora hasta la API y PostgreSQL. El negocio puede configurar sus servicios y horarios sin tocar código.
 
-[**Ver las demos**](https://github.com/Punyjeisel/AppointmentApp#videos-de-demostración) · [Probar la demo](https://punnyserver.tailb33e70.ts.net/) · [Ver el código](https://github.com/Punyjeisel/AppointmentApp)
+[**Probar la demo**](https://punnyserver.tailb33e70.ts.net/) · [Video y detalles en LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7538019153908117504/)
 
 **Nuevo: chat web y WhatsApp en pruebas (62 s).** El chat responde preguntas de horarios y ubicación. En WhatsApp, la consulta de citas privadas exige una cuenta vinculada. El video usa un número de prueba de Meta y una simulación local.
 
@@ -39,23 +39,10 @@ https://github.com/user-attachments/assets/fca2d959-ace1-43ba-a164-f77a0d7cfc4d
 
 https://github.com/user-attachments/assets/839d7559-1aa5-414d-b426-a516a115fee4
 
-<table>
-  <tr>
-    <th width="50%">Horarios disponibles</th>
-    <th width="50%">Reprogramación de una cita</th>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Punyjeisel/AppointmentApp/blob/main/docs/portafolio/01-horarios.png"><img src="https://raw.githubusercontent.com/Punyjeisel/AppointmentApp/main/docs/portafolio/01-horarios.png" alt="AppointmentApp: selección de fecha y horarios disponibles" width="355"></a></td>
-    <td><a href="https://github.com/Punyjeisel/AppointmentApp/blob/main/docs/portafolio/02-reprogramacion.png"><img src="https://raw.githubusercontent.com/Punyjeisel/AppointmentApp/main/docs/portafolio/02-reprogramacion.png" alt="AppointmentApp: selección de un horario al reprogramar" width="355"></a></td>
-  </tr>
-</table>
-
 - **Agenda que se adapta al negocio:** servicios con duración propia, capacidad de atención, turnos, horarios semanales y bloqueos.
 - **Disponibilidad validada en la API:** el servidor combina la configuración de la agenda con las citas existentes y vuelve a comprobar el turno al reservar.
 - **Dos formas de reservar:** el visitante consulta sus citas con un código temporal; el cliente registrado usa los datos verificados de su cuenta.
 - **Chat de ayuda automatizado:** responde con los horarios y la ubicación configurados por el negocio y muestra un enlace a Google Maps. El adaptador opcional de WhatsApp ofrece información pública y limita la consulta de citas a números vinculados a una cuenta activa; el recorrido de WhatsApp se validó en un entorno de pruebas.
-
-**Otros recorridos:** [Visitante sin cuenta · 21 s](https://github.com/Punyjeisel/AppointmentApp/blob/main/docs/portafolio/01-flujo-visitante-sin-cuenta.mp4) · [Cliente registrado · 22 s](https://github.com/Punyjeisel/AppointmentApp/blob/main/docs/portafolio/02-flujo-usuario-registrado.mp4)
 
 **Stack:** C# · ASP.NET Core Web API · React · TypeScript · PostgreSQL · EF Core.
 
